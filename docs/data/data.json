@@ -1,151 +1,7 @@
 {
-  "geradoEm": "2026-12-20T17:03:22.169Z",
+  "geradoEm": "2026-12-20T21:18:41.364Z",
   "fonte": "football-data.org",
   "proximosJogos": [
-    {
-      "id": 558485,
-      "data": "2026-12-20T17:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Serie A",
-      "competicaoCodigo": "SA",
-      "mandante": "Genoa CFC",
-      "mandanteId": 107,
-      "mandanteEscudo": "https://crests.football-data.org/107.png",
-      "visitante": "Udinese Calcio",
-      "visitanteId": 115,
-      "visitanteEscudo": "https://crests.football-data.org/115.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 564790,
-      "data": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primera Division",
-      "competicaoCodigo": "PD",
-      "mandante": "Deportivo Alavés",
-      "mandanteId": 263,
-      "mandanteEscudo": "https://crests.football-data.org/263.png",
-      "visitante": "Elche CF",
-      "visitanteId": 285,
-      "visitanteEscudo": "https://crests.football-data.org/285.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 564789,
-      "data": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primera Division",
-      "competicaoCodigo": "PD",
-      "mandante": "Getafe CF",
-      "mandanteId": 82,
-      "mandanteEscudo": "https://crests.football-data.org/82.png",
-      "visitante": "Levante UD",
-      "visitanteId": 88,
-      "visitanteEscudo": "https://crests.football-data.org/88.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 567386,
-      "data": "2026-12-20T18:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primeira Liga",
-      "competicaoCodigo": "PPL",
-      "mandante": "CF Estrela da Amadora",
-      "mandanteId": 9136,
-      "mandanteEscudo": "https://crests.football-data.org/9136.png",
-      "visitante": "CS Marítimo",
-      "visitanteId": 5575,
-      "visitanteEscudo": "https://crests.football-data.org/5575.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 565893,
-      "data": "2026-12-20T18:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Bundesliga",
-      "competicaoCodigo": "BL1",
-      "mandante": "FC Schalke 04",
-      "mandanteId": 6,
-      "mandanteEscudo": "https://crests.football-data.org/6.png",
-      "visitante": "Borussia Mönchengladbach",
-      "visitanteId": 18,
-      "visitanteEscudo": "https://crests.football-data.org/18.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 558795,
-      "data": "2026-12-20T19:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Eredivisie",
-      "competicaoCodigo": "DED",
-      "mandante": "PSV",
-      "mandanteId": 674,
-      "mandanteEscudo": "https://crests.football-data.org/674.png",
-      "visitante": "PEC Zwolle",
-      "visitanteId": 684,
-      "visitanteEscudo": "https://crests.football-data.org/684.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 558483,
-      "data": "2026-12-20T19:45:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Serie A",
-      "competicaoCodigo": "SA",
-      "mandante": "Atalanta BC",
-      "mandanteId": 102,
-      "mandanteEscudo": "https://crests.football-data.org/102.png",
-      "visitante": "SSC Napoli",
-      "visitanteId": 113,
-      "visitanteEscudo": "https://crests.football-data.org/113.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 564796,
-      "data": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primera Division",
-      "competicaoCodigo": "PD",
-      "mandante": "RC Deportivo La Coruña",
-      "mandanteId": 560,
-      "mandanteEscudo": "https://crests.football-data.org/560.png",
-      "visitante": "Real Madrid CF",
-      "visitanteId": 86,
-      "visitanteEscudo": "https://crests.football-data.org/86.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 567389,
-      "data": "2026-12-20T20:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primeira Liga",
-      "competicaoCodigo": "PPL",
-      "mandante": "CD Santa Clara",
-      "mandanteId": 5530,
-      "mandanteEscudo": "https://crests.football-data.org/5530.png",
-      "visitante": "Vitória SC",
-      "visitanteId": 5543,
-      "visitanteEscudo": "https://crests.football-data.org/5543.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
     {
       "id": 567383,
       "data": "2026-12-21T18:45:00Z",
@@ -163,22 +19,6 @@
       "placarVisitante": null
     },
     {
-      "id": 560701,
-      "data": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Chelsea FC",
-      "mandanteId": 61,
-      "mandanteEscudo": "https://crests.football-data.org/61.png",
-      "visitante": "Aston Villa FC",
-      "visitanteId": 58,
-      "visitanteEscudo": "https://crests.football-data.org/58.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
       "id": 564788,
       "data": "2026-12-21T20:00:00Z",
       "status": "TIMED",
@@ -191,6 +31,22 @@
       "visitante": "Real Betis Balompié",
       "visitanteId": 90,
       "visitanteEscudo": "https://crests.football-data.org/90.png",
+      "placarMandante": null,
+      "placarVisitante": null
+    },
+    {
+      "id": 560701,
+      "data": "2026-12-21T20:00:00Z",
+      "status": "TIMED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Premier League",
+      "competicaoCodigo": "PL",
+      "mandante": "Chelsea FC",
+      "mandanteId": 61,
+      "mandanteEscudo": "https://crests.football-data.org/61.png",
+      "visitante": "Aston Villa FC",
+      "visitanteId": 58,
+      "visitanteEscudo": "https://crests.football-data.org/58.png",
       "placarMandante": null,
       "placarVisitante": null
     },
@@ -357,22 +213,6 @@
       "placarVisitante": 2
     },
     {
-      "id": 562003,
-      "data": "2026-12-12T12:30:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Championship",
-      "competicaoCodigo": "ELC",
-      "mandante": "Preston North End FC",
-      "mandanteId": 1081,
-      "mandanteEscudo": "https://crests.football-data.org/1081.png",
-      "visitante": "Middlesbrough FC",
-      "visitanteId": 343,
-      "visitanteEscudo": "https://crests.football-data.org/343.png",
-      "placarMandante": 1,
-      "placarVisitante": 3
-    },
-    {
       "id": 562005,
       "data": "2026-12-12T12:30:00Z",
       "status": "FINISHED",
@@ -387,6 +227,22 @@
       "visitanteEscudo": "https://crests.football-data.org/74.png",
       "placarMandante": 1,
       "placarVisitante": 0
+    },
+    {
+      "id": 562003,
+      "data": "2026-12-12T12:30:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Championship",
+      "competicaoCodigo": "ELC",
+      "mandante": "Preston North End FC",
+      "mandanteId": 1081,
+      "mandanteEscudo": "https://crests.football-data.org/1081.png",
+      "visitante": "Middlesbrough FC",
+      "visitanteId": 343,
+      "visitanteEscudo": "https://crests.football-data.org/343.png",
+      "placarMandante": 1,
+      "placarVisitante": 3
     },
     {
       "id": 564782,
@@ -485,22 +341,6 @@
       "placarVisitante": 1
     },
     {
-      "id": 562008,
-      "data": "2026-12-12T15:00:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Championship",
-      "competicaoCodigo": "ELC",
-      "mandante": "Blackburn Rovers FC",
-      "mandanteId": 59,
-      "mandanteEscudo": "https://crests.football-data.org/59.png",
-      "visitante": "Derby County FC",
-      "visitanteId": 342,
-      "visitanteEscudo": "https://crests.football-data.org/342.png",
-      "placarMandante": 0,
-      "placarVisitante": 1
-    },
-    {
       "id": 560690,
       "data": "2026-12-12T15:00:00Z",
       "status": "FINISHED",
@@ -578,6 +418,22 @@
       "visitanteId": 340,
       "visitanteEscudo": "https://crests.football-data.org/340.png",
       "placarMandante": 4,
+      "placarVisitante": 1
+    },
+    {
+      "id": 562008,
+      "data": "2026-12-12T15:00:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Championship",
+      "competicaoCodigo": "ELC",
+      "mandante": "Blackburn Rovers FC",
+      "mandanteId": 59,
+      "mandanteEscudo": "https://crests.football-data.org/59.png",
+      "visitante": "Derby County FC",
+      "visitanteId": 342,
+      "visitanteEscudo": "https://crests.football-data.org/342.png",
+      "placarMandante": 0,
       "placarVisitante": 1
     },
     {
@@ -661,22 +517,6 @@
       "placarVisitante": 0
     },
     {
-      "id": 558804,
-      "data": "2026-12-12T15:30:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Eredivisie",
-      "competicaoCodigo": "DED",
-      "mandante": "FC Utrecht",
-      "mandanteId": 676,
-      "mandanteEscudo": "https://crests.football-data.org/676.png",
-      "visitante": "Fortuna Sittard",
-      "visitanteId": 1920,
-      "visitanteEscudo": "https://crests.football-data.org/1920.png",
-      "placarMandante": 1,
-      "placarVisitante": 0
-    },
-    {
       "id": 567380,
       "data": "2026-12-12T15:30:00Z",
       "status": "FINISHED",
@@ -690,6 +530,22 @@
       "visitanteId": 5530,
       "visitanteEscudo": "https://crests.football-data.org/5530.png",
       "placarMandante": 2,
+      "placarVisitante": 0
+    },
+    {
+      "id": 558804,
+      "data": "2026-12-12T15:30:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Eredivisie",
+      "competicaoCodigo": "DED",
+      "mandante": "FC Utrecht",
+      "mandanteId": 676,
+      "mandanteEscudo": "https://crests.football-data.org/676.png",
+      "visitante": "Fortuna Sittard",
+      "visitanteId": 1920,
+      "visitanteEscudo": "https://crests.football-data.org/1920.png",
+      "placarMandante": 1,
       "placarVisitante": 0
     },
     {
@@ -821,22 +677,6 @@
       "placarVisitante": 1
     },
     {
-      "id": 559595,
-      "data": "2026-12-12T19:45:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Ligue 1",
-      "competicaoCodigo": "FL1",
-      "mandante": "OGC Nice",
-      "mandanteId": 522,
-      "mandanteEscudo": "https://crests.football-data.org/522.png",
-      "visitante": "Racing Club de Lens",
-      "visitanteId": 546,
-      "visitanteEscudo": "https://crests.football-data.org/546.png",
-      "placarMandante": 1,
-      "placarVisitante": 2
-    },
-    {
       "id": 558490,
       "data": "2026-12-12T19:45:00Z",
       "status": "FINISHED",
@@ -883,6 +723,22 @@
       "visitanteEscudo": "https://crests.football-data.org/535.png",
       "placarMandante": 2,
       "placarVisitante": 0
+    },
+    {
+      "id": 559595,
+      "data": "2026-12-12T19:45:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Ligue 1",
+      "competicaoCodigo": "FL1",
+      "mandante": "OGC Nice",
+      "mandanteId": 522,
+      "mandanteEscudo": "https://crests.football-data.org/522.png",
+      "visitante": "Racing Club de Lens",
+      "visitanteId": 546,
+      "visitanteEscudo": "https://crests.football-data.org/546.png",
+      "placarMandante": 1,
+      "placarVisitante": 2
     },
     {
       "id": 564785,
@@ -1013,22 +869,6 @@
       "placarVisitante": 0
     },
     {
-      "id": 560688,
-      "data": "2026-12-13T14:00:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Arsenal FC",
-      "mandanteId": 57,
-      "mandanteEscudo": "https://crests.football-data.org/57.png",
-      "visitante": "AFC Bournemouth",
-      "visitanteId": 1044,
-      "visitanteEscudo": "https://crests.football-data.org/bournemouth.png",
-      "placarMandante": 4,
-      "placarVisitante": 1
-    },
-    {
       "id": 558495,
       "data": "2026-12-13T14:00:00Z",
       "status": "FINISHED",
@@ -1059,6 +899,22 @@
       "visitanteEscudo": "https://crests.football-data.org/351.png",
       "placarMandante": 2,
       "placarVisitante": 2
+    },
+    {
+      "id": 560688,
+      "data": "2026-12-13T14:00:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Premier League",
+      "competicaoCodigo": "PL",
+      "mandante": "Arsenal FC",
+      "mandanteId": 57,
+      "mandanteEscudo": "https://crests.football-data.org/57.png",
+      "visitante": "AFC Bournemouth",
+      "visitanteId": 1044,
+      "visitanteEscudo": "https://crests.football-data.org/bournemouth.png",
+      "placarMandante": 4,
+      "placarVisitante": 1
     },
     {
       "id": 559601,
@@ -1141,22 +997,6 @@
       "placarVisitante": 1
     },
     {
-      "id": 567377,
-      "data": "2026-12-13T15:30:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primeira Liga",
-      "competicaoCodigo": "PPL",
-      "mandante": "Casa Pia AC",
-      "mandanteId": 6618,
-      "mandanteEscudo": "https://crests.football-data.org/6618.png",
-      "visitante": "CD Nacional",
-      "visitanteId": 5529,
-      "visitanteEscudo": "https://crests.football-data.org/5529.png",
-      "placarMandante": 0,
-      "placarVisitante": 1
-    },
-    {
       "id": 567379,
       "data": "2026-12-13T15:30:00Z",
       "status": "FINISHED",
@@ -1171,6 +1011,22 @@
       "visitanteEscudo": "https://crests.football-data.org/5531.png",
       "placarMandante": 2,
       "placarVisitante": 2
+    },
+    {
+      "id": 567377,
+      "data": "2026-12-13T15:30:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Primeira Liga",
+      "competicaoCodigo": "PPL",
+      "mandante": "Casa Pia AC",
+      "mandanteId": 6618,
+      "mandanteEscudo": "https://crests.football-data.org/6618.png",
+      "visitante": "CD Nacional",
+      "visitanteId": 5529,
+      "visitanteEscudo": "https://crests.football-data.org/5529.png",
+      "placarMandante": 0,
+      "placarVisitante": 1
     },
     {
       "id": 558807,
@@ -1333,22 +1189,6 @@
       "placarVisitante": 1
     },
     {
-      "id": 558489,
-      "data": "2026-12-13T19:45:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Serie A",
-      "competicaoCodigo": "SA",
-      "mandante": "SSC Napoli",
-      "mandanteId": 113,
-      "mandanteEscudo": "https://crests.football-data.org/113.png",
-      "visitante": "AC Milan",
-      "visitanteId": 98,
-      "visitanteEscudo": "https://crests.football-data.org/98.png",
-      "placarMandante": 1,
-      "placarVisitante": 1
-    },
-    {
       "id": 559594,
       "data": "2026-12-13T19:45:00Z",
       "status": "FINISHED",
@@ -1363,6 +1203,22 @@
       "visitanteEscudo": "https://crests.football-data.org/516.png",
       "placarMandante": 1,
       "placarVisitante": 2
+    },
+    {
+      "id": 558489,
+      "data": "2026-12-13T19:45:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Serie A",
+      "competicaoCodigo": "SA",
+      "mandante": "SSC Napoli",
+      "mandanteId": 113,
+      "mandanteEscudo": "https://crests.football-data.org/113.png",
+      "visitante": "AC Milan",
+      "visitanteId": 98,
+      "visitanteEscudo": "https://crests.football-data.org/98.png",
+      "placarMandante": 1,
+      "placarVisitante": 1
     },
     {
       "id": 564780,
@@ -1429,22 +1285,6 @@
       "placarVisitante": 2
     },
     {
-      "id": 560684,
-      "data": "2026-12-14T20:00:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Hull City AFC",
-      "mandanteId": 322,
-      "mandanteEscudo": "https://crests.football-data.org/322.png",
-      "visitante": "Tottenham Hotspur FC",
-      "visitanteId": 73,
-      "visitanteEscudo": "https://crests.football-data.org/73.png",
-      "placarMandante": 2,
-      "placarVisitante": 0
-    },
-    {
       "id": 564778,
       "data": "2026-12-14T20:00:00Z",
       "status": "FINISHED",
@@ -1459,6 +1299,22 @@
       "visitanteEscudo": "https://crests.football-data.org/558.png",
       "placarMandante": 1,
       "placarVisitante": 1
+    },
+    {
+      "id": 560684,
+      "data": "2026-12-14T20:00:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Premier League",
+      "competicaoCodigo": "PL",
+      "mandante": "Hull City AFC",
+      "mandanteId": 322,
+      "mandanteEscudo": "https://crests.football-data.org/322.png",
+      "visitante": "Tottenham Hotspur FC",
+      "visitanteId": 73,
+      "visitanteEscudo": "https://crests.football-data.org/73.png",
+      "placarMandante": 2,
+      "placarVisitante": 0
     },
     {
       "id": 567381,
@@ -1557,22 +1413,6 @@
       "placarVisitante": 0
     },
     {
-      "id": 562022,
-      "data": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Championship",
-      "competicaoCodigo": "ELC",
-      "mandante": "Birmingham City FC",
-      "mandanteId": 332,
-      "mandanteEscudo": "https://crests.football-data.org/332.png",
-      "visitante": "West Ham United FC",
-      "visitanteId": 563,
-      "visitanteEscudo": "https://crests.football-data.org/563.png",
-      "placarMandante": 0,
-      "placarVisitante": 2
-    },
-    {
       "id": 562014,
       "data": "2026-12-19T12:30:00Z",
       "status": "FINISHED",
@@ -1619,6 +1459,22 @@
       "visitanteEscudo": "https://crests.football-data.org/348.png",
       "placarMandante": 1,
       "placarVisitante": 1
+    },
+    {
+      "id": 562022,
+      "data": "2026-12-19T12:30:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Championship",
+      "competicaoCodigo": "ELC",
+      "mandante": "Birmingham City FC",
+      "mandanteId": 332,
+      "mandanteEscudo": "https://crests.football-data.org/332.png",
+      "visitante": "West Ham United FC",
+      "visitanteId": 563,
+      "visitanteEscudo": "https://crests.football-data.org/563.png",
+      "placarMandante": 0,
+      "placarVisitante": 2
     },
     {
       "id": 560695,
@@ -1685,22 +1541,6 @@
       "placarVisitante": 1
     },
     {
-      "id": 565899,
-      "data": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Bundesliga",
-      "competicaoCodigo": "BL1",
-      "mandante": "1. FSV Mainz 05",
-      "mandanteId": 15,
-      "mandanteEscudo": "https://crests.football-data.org/15.png",
-      "visitante": "1. FC Köln",
-      "visitanteId": 1,
-      "visitanteEscudo": "https://crests.football-data.org/1.png",
-      "placarMandante": 2,
-      "placarVisitante": 2
-    },
-    {
       "id": 565896,
       "data": "2026-12-19T14:30:00Z",
       "status": "FINISHED",
@@ -1715,6 +1555,22 @@
       "visitanteEscudo": "https://crests.football-data.org/19.png",
       "placarMandante": 4,
       "placarVisitante": 1
+    },
+    {
+      "id": 565899,
+      "data": "2026-12-19T14:30:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Bundesliga",
+      "competicaoCodigo": "BL1",
+      "mandante": "1. FSV Mainz 05",
+      "mandanteId": 15,
+      "mandanteEscudo": "https://crests.football-data.org/15.png",
+      "visitante": "1. FC Köln",
+      "visitanteId": 1,
+      "visitanteEscudo": "https://crests.football-data.org/1.png",
+      "placarMandante": 2,
+      "placarVisitante": 2
     },
     {
       "id": 565901,
@@ -1745,22 +1601,6 @@
       "visitante": "Hamburger SV",
       "visitanteId": 7,
       "visitanteEscudo": "https://crests.football-data.org/7.png",
-      "placarMandante": 1,
-      "placarVisitante": 1
-    },
-    {
-      "id": 562018,
-      "data": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Championship",
-      "competicaoCodigo": "ELC",
-      "mandante": "Derby County FC",
-      "mandanteId": 342,
-      "mandanteEscudo": "https://crests.football-data.org/342.png",
-      "visitante": "Lincoln City FC",
-      "visitanteId": 1126,
-      "visitanteEscudo": "https://crests.football-data.org/1126.png",
       "placarMandante": 1,
       "placarVisitante": 1
     },
@@ -1813,20 +1653,20 @@
       "placarVisitante": 0
     },
     {
-      "id": 562013,
+      "id": 562018,
       "data": "2026-12-19T15:00:00Z",
       "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "competicao": "Championship",
       "competicaoCodigo": "ELC",
-      "mandante": "Middlesbrough FC",
-      "mandanteId": 343,
-      "mandanteEscudo": "https://crests.football-data.org/343.png",
-      "visitante": "Portsmouth FC",
-      "visitanteId": 325,
-      "visitanteEscudo": "https://crests.football-data.org/325.png",
+      "mandante": "Derby County FC",
+      "mandanteId": 342,
+      "mandanteEscudo": "https://crests.football-data.org/342.png",
+      "visitante": "Lincoln City FC",
+      "visitanteId": 1126,
+      "visitanteEscudo": "https://crests.football-data.org/1126.png",
       "placarMandante": 1,
-      "placarVisitante": 0
+      "placarVisitante": 1
     },
     {
       "id": 562019,
@@ -1893,6 +1733,22 @@
       "placarVisitante": 3
     },
     {
+      "id": 562013,
+      "data": "2026-12-19T15:00:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Championship",
+      "competicaoCodigo": "ELC",
+      "mandante": "Middlesbrough FC",
+      "mandanteId": 343,
+      "mandanteEscudo": "https://crests.football-data.org/343.png",
+      "visitante": "Portsmouth FC",
+      "visitanteId": 325,
+      "visitanteEscudo": "https://crests.football-data.org/325.png",
+      "placarMandante": 1,
+      "placarVisitante": 0
+    },
+    {
       "id": 564791,
       "data": "2026-12-19T15:15:00Z",
       "status": "FINISHED",
@@ -1957,22 +1813,6 @@
       "placarVisitante": 1
     },
     {
-      "id": 564792,
-      "data": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primera Division",
-      "competicaoCodigo": "PD",
-      "mandante": "CA Osasuna",
-      "mandanteId": 79,
-      "mandanteEscudo": "https://crests.football-data.org/79.png",
-      "visitante": "Villarreal CF",
-      "visitanteId": 94,
-      "visitanteEscudo": "https://crests.football-data.org/94.png",
-      "placarMandante": 1,
-      "placarVisitante": 3
-    },
-    {
       "id": 565898,
       "data": "2026-12-19T17:30:00Z",
       "status": "FINISHED",
@@ -1987,6 +1827,22 @@
       "visitanteEscudo": "https://crests.football-data.org/4.png",
       "placarMandante": 2,
       "placarVisitante": 0
+    },
+    {
+      "id": 564792,
+      "data": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Primera Division",
+      "competicaoCodigo": "PD",
+      "mandante": "CA Osasuna",
+      "mandanteId": 79,
+      "mandanteEscudo": "https://crests.football-data.org/79.png",
+      "visitante": "Villarreal CF",
+      "visitanteId": 94,
+      "visitanteEscudo": "https://crests.football-data.org/94.png",
+      "placarMandante": 1,
+      "placarVisitante": 3
     },
     {
       "id": 558793,
@@ -2728,6 +2584,19 @@
         },
         {
           "posicao": 9,
+          "time": "TSG 1899 Hoffenheim",
+          "escudo": "https://crests.football-data.org/2.png",
+          "pontos": 19,
+          "jogos": 14,
+          "vitorias": 6,
+          "empates": 1,
+          "derrotas": 7,
+          "golsPro": 25,
+          "golsContra": 25,
+          "saldoGols": 0
+        },
+        {
+          "posicao": 9,
           "time": "SV Werder Bremen",
           "escudo": "https://crests.football-data.org/12.png",
           "pontos": 19,
@@ -2738,19 +2607,6 @@
           "golsPro": 25,
           "golsContra": 25,
           "saldoGols": 0
-        },
-        {
-          "posicao": 10,
-          "time": "TSG 1899 Hoffenheim",
-          "escudo": "https://crests.football-data.org/2.png",
-          "pontos": 19,
-          "jogos": 14,
-          "vitorias": 6,
-          "empates": 1,
-          "derrotas": 7,
-          "golsPro": 22,
-          "golsContra": 24,
-          "saldoGols": -2
         },
         {
           "posicao": 11,
@@ -2821,14 +2677,14 @@
           "posicao": 16,
           "time": "FC Schalke 04",
           "escudo": "https://crests.football-data.org/6.png",
-          "pontos": 10,
-          "jogos": 13,
-          "vitorias": 2,
+          "pontos": 13,
+          "jogos": 14,
+          "vitorias": 3,
           "empates": 4,
           "derrotas": 7,
-          "golsPro": 9,
-          "golsContra": 21,
-          "saldoGols": -12
+          "golsPro": 11,
+          "golsContra": 22,
+          "saldoGols": -11
         },
         {
           "posicao": 17,
@@ -2839,22 +2695,22 @@
           "vitorias": 1,
           "empates": 4,
           "derrotas": 9,
-          "golsPro": 11,
-          "golsContra": 34,
-          "saldoGols": -23
+          "golsPro": 12,
+          "golsContra": 37,
+          "saldoGols": -25
         },
         {
           "posicao": 18,
           "time": "Borussia Mönchengladbach",
           "escudo": "https://crests.football-data.org/18.png",
           "pontos": 6,
-          "jogos": 13,
+          "jogos": 14,
           "vitorias": 1,
           "empates": 3,
-          "derrotas": 9,
-          "golsPro": 18,
-          "golsContra": 34,
-          "saldoGols": -16
+          "derrotas": 10,
+          "golsPro": 19,
+          "golsContra": 36,
+          "saldoGols": -17
         }
       ]
     },
@@ -2866,14 +2722,14 @@
           "posicao": 1,
           "time": "PSV",
           "escudo": "https://crests.football-data.org/674.png",
-          "pontos": 38,
-          "jogos": 16,
-          "vitorias": 12,
+          "pontos": 41,
+          "jogos": 17,
+          "vitorias": 13,
           "empates": 2,
           "derrotas": 2,
-          "golsPro": 54,
+          "golsPro": 55,
           "golsContra": 18,
-          "saldoGols": 36
+          "saldoGols": 37
         },
         {
           "posicao": 2,
@@ -3036,13 +2892,13 @@
           "time": "PEC Zwolle",
           "escudo": "https://crests.football-data.org/684.png",
           "pontos": 17,
-          "jogos": 16,
+          "jogos": 17,
           "vitorias": 4,
           "empates": 5,
-          "derrotas": 7,
+          "derrotas": 8,
           "golsPro": 17,
-          "golsContra": 28,
-          "saldoGols": -11
+          "golsContra": 29,
+          "saldoGols": -12
         },
         {
           "posicao": 15,
@@ -3385,14 +3241,14 @@
           "posicao": 2,
           "time": "Real Madrid CF",
           "escudo": "https://crests.football-data.org/86.png",
-          "pontos": 40,
-          "jogos": 17,
-          "vitorias": 13,
+          "pontos": 43,
+          "jogos": 18,
+          "vitorias": 14,
           "empates": 1,
           "derrotas": 3,
-          "golsPro": 44,
+          "golsPro": 45,
           "golsContra": 14,
-          "saldoGols": 30
+          "saldoGols": 31
         },
         {
           "posicao": 3,
@@ -3474,6 +3330,19 @@
         },
         {
           "posicao": 9,
+          "time": "Deportivo Alavés",
+          "escudo": "https://crests.football-data.org/263.png",
+          "pontos": 24,
+          "jogos": 17,
+          "vitorias": 6,
+          "empates": 6,
+          "derrotas": 5,
+          "golsPro": 27,
+          "golsContra": 24,
+          "saldoGols": 3
+        },
+        {
+          "posicao": 10,
           "time": "RCD Espanyol de Barcelona",
           "escudo": "https://crests.football-data.org/80.png",
           "pontos": 21,
@@ -3484,19 +3353,6 @@
           "golsPro": 19,
           "golsContra": 17,
           "saldoGols": 2
-        },
-        {
-          "posicao": 10,
-          "time": "Deportivo Alavés",
-          "escudo": "https://crests.football-data.org/263.png",
-          "pontos": 21,
-          "jogos": 16,
-          "vitorias": 5,
-          "empates": 6,
-          "derrotas": 5,
-          "golsPro": 25,
-          "golsContra": 24,
-          "saldoGols": 1
         },
         {
           "posicao": 11,
@@ -3529,13 +3385,13 @@
           "time": "RC Deportivo La Coruña",
           "escudo": "https://crests.football-data.org/560.png",
           "pontos": 19,
-          "jogos": 16,
+          "jogos": 17,
           "vitorias": 4,
           "empates": 7,
-          "derrotas": 5,
+          "derrotas": 6,
           "golsPro": 20,
-          "golsContra": 24,
-          "saldoGols": -4
+          "golsContra": 25,
+          "saldoGols": -5
         },
         {
           "posicao": 14,
@@ -3565,6 +3421,19 @@
         },
         {
           "posicao": 16,
+          "time": "Getafe CF",
+          "escudo": "https://crests.football-data.org/82.png",
+          "pontos": 16,
+          "jogos": 17,
+          "vitorias": 4,
+          "empates": 4,
+          "derrotas": 9,
+          "golsPro": 9,
+          "golsContra": 26,
+          "saldoGols": -17
+        },
+        {
+          "posicao": 17,
           "time": "RC Celta de Vigo",
           "escudo": "https://crests.football-data.org/558.png",
           "pontos": 14,
@@ -3577,43 +3446,30 @@
           "saldoGols": -7
         },
         {
-          "posicao": 17,
+          "posicao": 18,
           "time": "Levante UD",
           "escudo": "https://crests.football-data.org/88.png",
           "pontos": 13,
-          "jogos": 16,
+          "jogos": 17,
           "vitorias": 2,
           "empates": 7,
-          "derrotas": 7,
+          "derrotas": 8,
           "golsPro": 22,
-          "golsContra": 30,
-          "saldoGols": -8
-        },
-        {
-          "posicao": 18,
-          "time": "Getafe CF",
-          "escudo": "https://crests.football-data.org/82.png",
-          "pontos": 13,
-          "jogos": 16,
-          "vitorias": 3,
-          "empates": 4,
-          "derrotas": 9,
-          "golsPro": 8,
-          "golsContra": 26,
-          "saldoGols": -18
+          "golsContra": 31,
+          "saldoGols": -9
         },
         {
           "posicao": 19,
           "time": "Elche CF",
           "escudo": "https://crests.football-data.org/285.png",
           "pontos": 12,
-          "jogos": 16,
+          "jogos": 17,
           "vitorias": 2,
           "empates": 6,
-          "derrotas": 8,
+          "derrotas": 9,
           "golsPro": 17,
-          "golsContra": 26,
-          "saldoGols": -9
+          "golsContra": 28,
+          "saldoGols": -11
         },
         {
           "posicao": 20,
@@ -4235,10 +4091,10 @@
           "posicao": 4,
           "time": "CD Santa Clara",
           "escudo": "https://crests.football-data.org/5530.png",
-          "pontos": 25,
-          "jogos": 14,
+          "pontos": 26,
+          "jogos": 15,
           "vitorias": 7,
-          "empates": 4,
+          "empates": 5,
           "derrotas": 3,
           "golsPro": 20,
           "golsContra": 12,
@@ -4311,19 +4167,6 @@
         },
         {
           "posicao": 10,
-          "time": "Moreirense FC",
-          "escudo": "https://crests.football-data.org/583.png",
-          "pontos": 18,
-          "jogos": 15,
-          "vitorias": 5,
-          "empates": 3,
-          "derrotas": 7,
-          "golsPro": 18,
-          "golsContra": 26,
-          "saldoGols": -8
-        },
-        {
-          "posicao": 11,
           "time": "FC Famalicão",
           "escudo": "https://crests.football-data.org/5531.png",
           "pontos": 17,
@@ -4336,26 +4179,39 @@
           "saldoGols": -1
         },
         {
-          "posicao": 12,
+          "posicao": 11,
           "time": "CD Nacional",
           "escudo": "https://crests.football-data.org/5529.png",
-          "pontos": 16,
+          "pontos": 17,
           "jogos": 15,
           "vitorias": 5,
-          "empates": 1,
-          "derrotas": 9,
-          "golsPro": 14,
+          "empates": 2,
+          "derrotas": 8,
+          "golsPro": 15,
           "golsContra": 25,
-          "saldoGols": -11
+          "saldoGols": -10
+        },
+        {
+          "posicao": 12,
+          "time": "Moreirense FC",
+          "escudo": "https://crests.football-data.org/583.png",
+          "pontos": 16,
+          "jogos": 15,
+          "vitorias": 4,
+          "empates": 4,
+          "derrotas": 7,
+          "golsPro": 18,
+          "golsContra": 27,
+          "saldoGols": -9
         },
         {
           "posicao": 13,
           "time": "Vitória SC",
           "escudo": "https://crests.football-data.org/5543.png",
-          "pontos": 14,
-          "jogos": 14,
+          "pontos": 15,
+          "jogos": 15,
           "vitorias": 3,
-          "empates": 5,
+          "empates": 6,
           "derrotas": 6,
           "golsPro": 14,
           "golsContra": 14,
@@ -4365,13 +4221,13 @@
           "posicao": 14,
           "time": "CF Estrela da Amadora",
           "escudo": "https://crests.football-data.org/9136.png",
-          "pontos": 14,
-          "jogos": 14,
+          "pontos": 15,
+          "jogos": 15,
           "vitorias": 3,
-          "empates": 5,
+          "empates": 6,
           "derrotas": 6,
-          "golsPro": 21,
-          "golsContra": 26,
+          "golsPro": 22,
+          "golsContra": 27,
           "saldoGols": -5
         },
         {
@@ -4404,13 +4260,13 @@
           "posicao": 17,
           "time": "CS Marítimo",
           "escudo": "https://crests.football-data.org/5575.png",
-          "pontos": 8,
-          "jogos": 13,
+          "pontos": 9,
+          "jogos": 14,
           "vitorias": 2,
-          "empates": 2,
+          "empates": 3,
           "derrotas": 9,
-          "golsPro": 13,
-          "golsContra": 28,
+          "golsPro": 14,
+          "golsContra": 29,
           "saldoGols": -15
         },
         {
@@ -4543,29 +4399,29 @@
         },
         {
           "posicao": 9,
-          "time": "Atalanta BC",
-          "escudo": "https://crests.football-data.org/102.png",
-          "pontos": 22,
-          "jogos": 15,
+          "time": "SSC Napoli",
+          "escudo": "https://crests.football-data.org/113.png",
+          "pontos": 23,
+          "jogos": 16,
           "vitorias": 6,
-          "empates": 4,
+          "empates": 5,
           "derrotas": 5,
-          "golsPro": 28,
-          "golsContra": 27,
-          "saldoGols": 1
+          "golsPro": 22,
+          "golsContra": 17,
+          "saldoGols": 5
         },
         {
           "posicao": 10,
-          "time": "SSC Napoli",
-          "escudo": "https://crests.football-data.org/113.png",
-          "pontos": 20,
-          "jogos": 15,
-          "vitorias": 5,
-          "empates": 5,
-          "derrotas": 5,
-          "golsPro": 20,
-          "golsContra": 16,
-          "saldoGols": 4
+          "time": "Atalanta BC",
+          "escudo": "https://crests.football-data.org/102.png",
+          "pontos": 22,
+          "jogos": 16,
+          "vitorias": 6,
+          "empates": 4,
+          "derrotas": 6,
+          "golsPro": 29,
+          "golsContra": 29,
+          "saldoGols": 0
         },
         {
           "posicao": 11,
@@ -4595,19 +4451,6 @@
         },
         {
           "posicao": 13,
-          "time": "Genoa CFC",
-          "escudo": "https://crests.football-data.org/107.png",
-          "pontos": 18,
-          "jogos": 16,
-          "vitorias": 5,
-          "empates": 3,
-          "derrotas": 8,
-          "golsPro": 15,
-          "golsContra": 25,
-          "saldoGols": -10
-        },
-        {
-          "posicao": 14,
           "time": "Cagliari Calcio",
           "escudo": "https://crests.football-data.org/104.png",
           "pontos": 17,
@@ -4618,6 +4461,19 @@
           "golsPro": 11,
           "golsContra": 22,
           "saldoGols": -11
+        },
+        {
+          "posicao": 14,
+          "time": "Genoa CFC",
+          "escudo": "https://crests.football-data.org/107.png",
+          "pontos": 17,
+          "jogos": 16,
+          "vitorias": 5,
+          "empates": 2,
+          "derrotas": 9,
+          "golsPro": 15,
+          "golsContra": 27,
+          "saldoGols": -12
         },
         {
           "posicao": 15,
@@ -4660,6 +4516,19 @@
         },
         {
           "posicao": 18,
+          "time": "Udinese Calcio",
+          "escudo": "https://crests.football-data.org/115.png",
+          "pontos": 12,
+          "jogos": 16,
+          "vitorias": 3,
+          "empates": 3,
+          "derrotas": 10,
+          "golsPro": 18,
+          "golsContra": 33,
+          "saldoGols": -15
+        },
+        {
+          "posicao": 19,
           "time": "Venezia FC",
           "escudo": "https://crests.football-data.org/454.png",
           "pontos": 11,
@@ -4672,7 +4541,7 @@
           "saldoGols": -17
         },
         {
-          "posicao": 19,
+          "posicao": 20,
           "time": "Parma Calcio 1913",
           "escudo": "https://crests.football-data.org/112.png",
           "pontos": 11,
@@ -4683,19 +4552,6 @@
           "golsPro": 12,
           "golsContra": 30,
           "saldoGols": -18
-        },
-        {
-          "posicao": 20,
-          "time": "Udinese Calcio",
-          "escudo": "https://crests.football-data.org/115.png",
-          "pontos": 10,
-          "jogos": 16,
-          "vitorias": 2,
-          "empates": 4,
-          "derrotas": 10,
-          "golsPro": 16,
-          "golsContra": 33,
-          "saldoGols": -17
         }
       ]
     },
@@ -4712,8 +4568,8 @@
           "vitorias": 11,
           "empates": 4,
           "derrotas": 1,
-          "golsPro": 26,
-          "golsContra": 12,
+          "golsPro": 28,
+          "golsContra": 14,
           "saldoGols": 14
         },
         {
@@ -4959,294 +4815,14 @@
           "vitorias": 2,
           "empates": 5,
           "derrotas": 9,
-          "golsPro": 19,
-          "golsContra": 33,
+          "golsPro": 21,
+          "golsContra": 35,
           "saldoGols": -14
         }
       ]
     }
   ],
   "analises": [
-    {
-      "id": 564794,
-      "data": "2026-12-20T15:15:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primera Division",
-      "competicaoCodigo": "PD",
-      "mandante": "RC Celta de Vigo",
-      "mandanteId": 558,
-      "mandanteEscudo": "https://crests.football-data.org/558.png",
-      "visitante": "Club Atlético de Madrid",
-      "visitanteId": 78,
-      "visitanteEscudo": "https://crests.football-data.org/78.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 15,
-        "empate": 48,
-        "visitante": 37
-      },
-      "golsEsperados": {
-        "mandante": 0.85,
-        "visitante": 1.52
-      },
-      "placarMaisProvavel": "0x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (0.85 x 1.52). Placar mais provável: 0x1. Confiança: alta. Baseado em: mandante em 16º lugar na competição, visitante em 3º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 567390,
-      "data": "2026-12-20T15:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primeira Liga",
-      "competicaoCodigo": "PPL",
-      "mandante": "CD Nacional",
-      "mandanteId": 5529,
-      "mandanteEscudo": "https://crests.football-data.org/5529.png",
-      "visitante": "Moreirense FC",
-      "visitanteId": 583,
-      "visitanteEscudo": "https://crests.football-data.org/583.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 29,
-        "empate": 48,
-        "visitante": 23
-      },
-      "golsEsperados": {
-        "mandante": 1.56,
-        "visitante": 1.37
-      },
-      "placarMaisProvavel": "1x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.56 x 1.37). Placar mais provável: 1x1. Confiança: alta. Baseado em: mandante em 11º lugar na competição, visitante em 12º lugar, 24 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 558796,
-      "data": "2026-12-20T15:45:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Eredivisie",
-      "competicaoCodigo": "DED",
-      "mandante": "Go Ahead Eagles",
-      "mandanteId": 718,
-      "mandanteEscudo": "https://crests.football-data.org/718.png",
-      "visitante": "AFC Ajax",
-      "visitanteId": 678,
-      "visitanteEscudo": "https://crests.football-data.org/678.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 8,
-        "empate": 40,
-        "visitante": 52
-      },
-      "golsEsperados": {
-        "mandante": 1.11,
-        "visitante": 2.93
-      },
-      "placarMaisProvavel": "1x2",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.11 x 2.93). Placar mais provável: 1x2. Confiança: alta. Baseado em: mandante em 11º lugar na competição, visitante em 2º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 565900,
-      "data": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Bundesliga",
-      "competicaoCodigo": "BL1",
-      "mandante": "1. FC Union Berlin",
-      "mandanteId": 28,
-      "mandanteEscudo": "https://crests.football-data.org/28.png",
-      "visitante": "TSG 1899 Hoffenheim",
-      "visitanteId": 2,
-      "visitanteEscudo": "https://crests.football-data.org/2.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 14,
-        "empate": 45,
-        "visitante": 41
-      },
-      "golsEsperados": {
-        "mandante": 1.03,
-        "visitante": 1.95
-      },
-      "placarMaisProvavel": "1x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.03 x 1.95). Placar mais provável: 1x1. Confiança: alta. Baseado em: mandante em 17º lugar na competição, visitante em 13º lugar, 14 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 560699,
-      "data": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Arsenal FC",
-      "mandanteId": 57,
-      "mandanteEscudo": "https://crests.football-data.org/57.png",
-      "visitante": "Manchester United FC",
-      "visitanteId": 66,
-      "visitanteEscudo": "https://crests.football-data.org/66.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 58,
-        "empate": 38,
-        "visitante": 4
-      },
-      "golsEsperados": {
-        "mandante": 2.93,
-        "visitante": 0.65
-      },
-      "placarMaisProvavel": "2x0",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (2.93 x 0.65). Placar mais provável: 2x0. Confiança: alta. Baseado em: mandante em 1º lugar na competição, visitante em 19º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 558485,
-      "data": "2026-12-20T17:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Serie A",
-      "competicaoCodigo": "SA",
-      "mandante": "Genoa CFC",
-      "mandanteId": 107,
-      "mandanteEscudo": "https://crests.football-data.org/107.png",
-      "visitante": "Udinese Calcio",
-      "visitanteId": 115,
-      "visitanteEscudo": "https://crests.football-data.org/115.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 36,
-        "empate": 47,
-        "visitante": 17
-      },
-      "golsEsperados": {
-        "mandante": 1.65,
-        "visitante": 1.04
-      },
-      "placarMaisProvavel": "1x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.65 x 1.04). Placar mais provável: 1x1. Confiança: alta. Baseado em: mandante em 11º lugar na competição, visitante em 20º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 564790,
-      "data": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primera Division",
-      "competicaoCodigo": "PD",
-      "mandante": "Deportivo Alavés",
-      "mandanteId": 263,
-      "mandanteEscudo": "https://crests.football-data.org/263.png",
-      "visitante": "Elche CF",
-      "visitanteId": 285,
-      "visitanteEscudo": "https://crests.football-data.org/285.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 42,
-        "empate": 45,
-        "visitante": 13
-      },
-      "golsEsperados": {
-        "mandante": 1.91,
-        "visitante": 0.94
-      },
-      "placarMaisProvavel": "1x0",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.91 x 0.94). Placar mais provável: 1x0. Confiança: alta. Baseado em: mandante em 9º lugar na competição, visitante em 19º lugar, 9 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 564789,
-      "data": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primera Division",
-      "competicaoCodigo": "PD",
-      "mandante": "Getafe CF",
-      "mandanteId": 82,
-      "mandanteEscudo": "https://crests.football-data.org/82.png",
-      "visitante": "Levante UD",
-      "visitanteId": 88,
-      "visitanteEscudo": "https://crests.football-data.org/88.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 14,
-        "empate": 50,
-        "visitante": 36
-      },
-      "golsEsperados": {
-        "mandante": 0.71,
-        "visitante": 1.32
-      },
-      "placarMaisProvavel": "0x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (0.71 x 1.32). Placar mais provável: 0x1. Confiança: alta. Baseado em: mandante em 18º lugar na competição, visitante em 17º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 567386,
-      "data": "2026-12-20T18:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primeira Liga",
-      "competicaoCodigo": "PPL",
-      "mandante": "CF Estrela da Amadora",
-      "mandanteId": 9136,
-      "mandanteEscudo": "https://crests.football-data.org/9136.png",
-      "visitante": "CS Marítimo",
-      "visitanteId": 5575,
-      "visitanteEscudo": "https://crests.football-data.org/5575.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 49,
-        "empate": 41,
-        "visitante": 10
-      },
-      "golsEsperados": {
-        "mandante": 2.71,
-        "visitante": 1.22
-      },
-      "placarMaisProvavel": "2x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (2.71 x 1.22). Placar mais provável: 2x1. Confiança: alta. Baseado em: mandante em 14º lugar na competição, visitante em 17º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 565893,
-      "data": "2026-12-20T18:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Bundesliga",
-      "competicaoCodigo": "BL1",
-      "mandante": "FC Schalke 04",
-      "mandanteId": 6,
-      "mandanteEscudo": "https://crests.football-data.org/6.png",
-      "visitante": "Borussia Mönchengladbach",
-      "visitanteId": 18,
-      "visitanteEscudo": "https://crests.football-data.org/18.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 26,
-        "empate": 49,
-        "visitante": 25
-      },
-      "golsEsperados": {
-        "mandante": 1.19,
-        "visitante": 1.15
-      },
-      "placarMaisProvavel": "1x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.19 x 1.15). Placar mais provável: 1x1. Confiança: alta. Baseado em: mandante em 16º lugar na competição, visitante em 18º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
     {
       "id": 558795,
       "data": "2026-12-20T19:00:00Z",
