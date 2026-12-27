@@ -1,71 +1,7 @@
 {
-  "geradoEm": "2026-12-27T12:53:52.663Z",
+  "geradoEm": "2026-12-27T19:30:16.193Z",
   "fonte": "football-data.org",
   "proximosJogos": [
-    {
-      "id": 560706,
-      "data": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Coventry City FC",
-      "mandanteId": 1076,
-      "mandanteEscudo": "https://crests.football-data.org/1076.png",
-      "visitante": "Chelsea FC",
-      "visitanteId": 61,
-      "visitanteEscudo": "https://crests.football-data.org/61.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 567395,
-      "data": "2026-12-27T15:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primeira Liga",
-      "competicaoCodigo": "PPL",
-      "mandante": "CD Santa Clara",
-      "mandanteId": 5530,
-      "mandanteEscudo": "https://crests.football-data.org/5530.png",
-      "visitante": "CF Estrela da Amadora",
-      "visitanteId": 9136,
-      "visitanteEscudo": "https://crests.football-data.org/9136.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 560703,
-      "data": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Manchester United FC",
-      "mandanteId": 66,
-      "mandanteEscudo": "https://crests.football-data.org/66.png",
-      "visitante": "Nottingham Forest FC",
-      "visitanteId": 351,
-      "visitanteEscudo": "https://crests.football-data.org/351.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
-    {
-      "id": 560704,
-      "data": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Crystal Palace FC",
-      "mandanteId": 354,
-      "mandanteEscudo": "https://crests.football-data.org/354.png",
-      "visitante": "Arsenal FC",
-      "visitanteId": 57,
-      "visitanteEscudo": "https://crests.football-data.org/57.png",
-      "placarMandante": null,
-      "placarVisitante": null
-    },
     {
       "id": 567399,
       "data": "2026-12-28T18:00:00Z",
@@ -4283,14 +4219,14 @@
           "posicao": 4,
           "time": "CD Santa Clara",
           "escudo": "https://crests.football-data.org/5530.png",
-          "pontos": 26,
-          "jogos": 15,
-          "vitorias": 7,
+          "pontos": 29,
+          "jogos": 16,
+          "vitorias": 8,
           "empates": 5,
           "derrotas": 3,
-          "golsPro": 21,
+          "golsPro": 25,
           "golsContra": 13,
-          "saldoGols": 8
+          "saldoGols": 12
         },
         {
           "posicao": 5,
@@ -4414,13 +4350,13 @@
           "time": "CF Estrela da Amadora",
           "escudo": "https://crests.football-data.org/9136.png",
           "pontos": 15,
-          "jogos": 15,
+          "jogos": 16,
           "vitorias": 3,
           "empates": 6,
-          "derrotas": 6,
+          "derrotas": 7,
           "golsPro": 22,
-          "golsContra": 27,
-          "saldoGols": -5
+          "golsContra": 31,
+          "saldoGols": -9
         },
         {
           "posicao": 15,
@@ -4755,10 +4691,10 @@
           "posicao": 1,
           "time": "Arsenal FC",
           "escudo": "https://crests.football-data.org/57.png",
-          "pontos": 37,
-          "jogos": 16,
+          "pontos": 38,
+          "jogos": 17,
           "vitorias": 11,
-          "empates": 4,
+          "empates": 5,
           "derrotas": 1,
           "golsPro": 28,
           "golsContra": 14,
@@ -4844,6 +4780,19 @@
         },
         {
           "posicao": 8,
+          "time": "Chelsea FC",
+          "escudo": "https://crests.football-data.org/61.png",
+          "pontos": 26,
+          "jogos": 17,
+          "vitorias": 8,
+          "empates": 2,
+          "derrotas": 7,
+          "golsPro": 33,
+          "golsContra": 30,
+          "saldoGols": 3
+        },
+        {
+          "posicao": 9,
           "time": "Hull City AFC",
           "escudo": "https://crests.football-data.org/322.png",
           "pontos": 25,
@@ -4856,7 +4805,7 @@
           "saldoGols": 6
         },
         {
-          "posicao": 9,
+          "posicao": 10,
           "time": "Newcastle United FC",
           "escudo": "https://crests.football-data.org/67.png",
           "pontos": 25,
@@ -4867,19 +4816,6 @@
           "golsPro": 26,
           "golsContra": 23,
           "saldoGols": 3
-        },
-        {
-          "posicao": 10,
-          "time": "Chelsea FC",
-          "escudo": "https://crests.football-data.org/61.png",
-          "pontos": 23,
-          "jogos": 16,
-          "vitorias": 7,
-          "empates": 2,
-          "derrotas": 7,
-          "golsPro": 30,
-          "golsContra": 29,
-          "saldoGols": 1
         },
         {
           "posicao": 11,
@@ -4912,13 +4848,13 @@
           "time": "Nottingham Forest FC",
           "escudo": "https://crests.football-data.org/351.png",
           "pontos": 18,
-          "jogos": 16,
+          "jogos": 17,
           "vitorias": 4,
           "empates": 6,
-          "derrotas": 6,
+          "derrotas": 7,
           "golsPro": 17,
-          "golsContra": 21,
-          "saldoGols": -4
+          "golsContra": 23,
+          "saldoGols": -6
         },
         {
           "posicao": 14,
@@ -4951,16 +4887,29 @@
           "time": "Coventry City FC",
           "escudo": "https://crests.football-data.org/1076.png",
           "pontos": 16,
-          "jogos": 16,
+          "jogos": 17,
           "vitorias": 5,
           "empates": 1,
-          "derrotas": 10,
-          "golsPro": 17,
-          "golsContra": 34,
-          "saldoGols": -17
+          "derrotas": 11,
+          "golsPro": 18,
+          "golsContra": 37,
+          "saldoGols": -19
         },
         {
           "posicao": 17,
+          "time": "Manchester United FC",
+          "escudo": "https://crests.football-data.org/66.png",
+          "pontos": 14,
+          "jogos": 17,
+          "vitorias": 3,
+          "empates": 5,
+          "derrotas": 9,
+          "golsPro": 23,
+          "golsContra": 35,
+          "saldoGols": -12
+        },
+        {
+          "posicao": 18,
           "time": "Fulham FC",
           "escudo": "https://crests.football-data.org/63.png",
           "pontos": 13,
@@ -4973,7 +4922,20 @@
           "saldoGols": -12
         },
         {
-          "posicao": 18,
+          "posicao": 19,
+          "time": "Crystal Palace FC",
+          "escudo": "https://crests.football-data.org/354.png",
+          "pontos": 13,
+          "jogos": 17,
+          "vitorias": 3,
+          "empates": 4,
+          "derrotas": 10,
+          "golsPro": 22,
+          "golsContra": 38,
+          "saldoGols": -16
+        },
+        {
+          "posicao": 20,
           "time": "Ipswich Town FC",
           "escudo": "https://crests.football-data.org/349.png",
           "pontos": 13,
@@ -4984,121 +4946,11 @@
           "golsPro": 18,
           "golsContra": 35,
           "saldoGols": -17
-        },
-        {
-          "posicao": 19,
-          "time": "Crystal Palace FC",
-          "escudo": "https://crests.football-data.org/354.png",
-          "pontos": 12,
-          "jogos": 16,
-          "vitorias": 3,
-          "empates": 3,
-          "derrotas": 10,
-          "golsPro": 22,
-          "golsContra": 38,
-          "saldoGols": -16
-        },
-        {
-          "posicao": 20,
-          "time": "Manchester United FC",
-          "escudo": "https://crests.football-data.org/66.png",
-          "pontos": 11,
-          "jogos": 16,
-          "vitorias": 2,
-          "empates": 5,
-          "derrotas": 9,
-          "golsPro": 21,
-          "golsContra": 35,
-          "saldoGols": -14
         }
       ]
     }
   ],
   "analises": [
-    {
-      "id": 560706,
-      "data": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Coventry City FC",
-      "mandanteId": 1076,
-      "mandanteEscudo": "https://crests.football-data.org/1076.png",
-      "visitante": "Chelsea FC",
-      "visitanteId": 61,
-      "visitanteEscudo": "https://crests.football-data.org/61.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 16,
-        "empate": 43,
-        "visitante": 41
-      },
-      "golsEsperados": {
-        "mandante": 1.56,
-        "visitante": 2.53
-      },
-      "placarMaisProvavel": "1x2",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.56 x 2.53). Placar mais provável: 1x2. Confiança: alta. Baseado em: mandante em 15º lugar na competição, visitante em 10º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 567395,
-      "data": "2026-12-27T15:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Primeira Liga",
-      "competicaoCodigo": "PPL",
-      "mandante": "CD Santa Clara",
-      "mandanteId": 5530,
-      "mandanteEscudo": "https://crests.football-data.org/5530.png",
-      "visitante": "CF Estrela da Amadora",
-      "visitanteId": 9136,
-      "visitanteEscudo": "https://crests.football-data.org/9136.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 46,
-        "empate": 44,
-        "visitante": 10
-      },
-      "golsEsperados": {
-        "mandante": 2.09,
-        "visitante": 0.83
-      },
-      "placarMaisProvavel": "2x0",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (2.09 x 0.83). Placar mais provável: 2x0. Confiança: alta. Baseado em: mandante em 4º lugar na competição, visitante em 14º lugar, 6 confronto(s) direto(s) considerado(s)."
-    },
-    {
-      "id": 560703,
-      "data": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "competicao": "Premier League",
-      "competicaoCodigo": "PL",
-      "mandante": "Manchester United FC",
-      "mandanteId": 66,
-      "mandanteEscudo": "https://crests.football-data.org/66.png",
-      "visitante": "Nottingham Forest FC",
-      "visitanteId": 351,
-      "visitanteEscudo": "https://crests.football-data.org/351.png",
-      "placarMandante": null,
-      "placarVisitante": null,
-      "probabilidades": {
-        "mandante": 25,
-        "empate": 47,
-        "visitante": 28
-      },
-      "golsEsperados": {
-        "mandante": 1.4,
-        "visitante": 1.48
-      },
-      "placarMaisProvavel": "1x1",
-      "confianca": "alta",
-      "obs": "Modelo de Poisson sobre gols esperados (1.4 x 1.48). Placar mais provável: 1x1. Confiança: alta. Baseado em: mandante em 20º lugar na competição, visitante em 13º lugar, 30 confronto(s) direto(s) considerado(s)."
-    },
     {
       "id": 560704,
       "data": "2026-12-27T19:00:00Z",
@@ -6190,6 +6042,34 @@
       "placarMaisProvavel": "1x0",
       "confianca": "alta",
       "obs": "Modelo de Poisson sobre gols esperados (1.41 x 0.79). Placar mais provável: 1x0. Confiança: alta. Baseado em: mandante em 3º lugar na competição, visitante em 4º lugar, 30 confronto(s) direto(s) considerado(s)."
+    },
+    {
+      "id": 562056,
+      "data": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "stage": "REGULAR_SEASON",
+      "competicao": "Championship",
+      "competicaoCodigo": "ELC",
+      "mandante": "Norwich City FC",
+      "mandanteId": 68,
+      "mandanteEscudo": "https://crests.football-data.org/68.png",
+      "visitante": "Lincoln City FC",
+      "visitanteId": 1126,
+      "visitanteEscudo": "https://crests.football-data.org/1126.png",
+      "placarMandante": null,
+      "placarVisitante": null,
+      "probabilidades": {
+        "mandante": 73,
+        "empate": 16,
+        "visitante": 11
+      },
+      "golsEsperados": {
+        "mandante": 2.55,
+        "visitante": 0.9
+      },
+      "placarMaisProvavel": "2x0",
+      "confianca": "média",
+      "obs": "Modelo de Poisson sobre gols esperados (2.55 x 0.9). Placar mais provável: 2x0. Confiança: média. Baseado em: mandante em 11º lugar na competição, visitante em 19º lugar, 2 confronto(s) direto(s) considerado(s)."
     },
     {
       "id": 562052,
